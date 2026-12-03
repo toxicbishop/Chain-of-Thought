@@ -12,3 +12,4 @@ overrides:
   "browserslist": ">=4.28.7"
   "js-yaml": ">=4.3.2"
   "baseline-browser-mapping": ">=2.11.0"
+  "minimatch@10.2.5": "11.0.8"
